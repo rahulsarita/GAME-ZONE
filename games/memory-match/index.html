@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memory Match</title>
+  <link rel="stylesheet" href="../../shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="../../assets/favicon.webp">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🎮Game Zone</div>
+    <ul class="nav-links">
+      <li><a href="../../index.html">🎮Games</a></li>
+      <li><a href="../../shared/about.html">About</a></li>
+    </ul>
+    <div class="toggle-container">
+      <label class="switch">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </nav>
+
+  <!-- Game -->
+  <main class="game-container">
+    <h1 class="game-title">Memory Match</h1>
+    <p class="status" id="status">Find all matching pairs!</p>
+
+    <div class="board" id="board"></div>
+
+    <div class="game-buttons">
+      <button onclick="location.reload()" class="play-btn">Restart</button>
+      <a href="../../index.html" class="play-btn">Back to Home</a>
+    </div>
+
+    <div class="how-to-play">
+      <h2>How to Play</h2>
+      <p>Click on two cards to flip them. If they match, they stay revealed. Match all pairs to win!</p>
+    </div>
+  </main>
+
+  <script src="../../shared/script.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+.game-container {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.game-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Maze Box */
+.game-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem auto;
+  padding: 10px;
+  border: 2px solid var(--cell-border);
+  border-radius: 10px;
+  background-color: var(--cell-bg);
+  position: relative;
+  width: fit-content;
+}
+
+canvas {
+  background-color: #111;
+  border-radius: 10px;
+  display: block;
+}
+#mazeCanvas{
+  border: 1rem solid black;
+}
+
+.result {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--text-color);
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: none;
+  text-align: center;
+}
+
+/* Buttons */
+.game-buttons {
+  margin: 1.5rem 0;
+  
+}
+
+.play-btn {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 1rem;
+  border: 2px solid;
+  border-radius: 6px;
+  background-color: #00bfff;
+  color: var(--btn-text);
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+}
+
+.play-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+/* Instructions */
+.how-to-play {
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+/* Theme Variables */
+body.light {
+  --cell-bg: #ffffff;
+  --cell-border: #00000080;
+  --cell-hover: #f0f0f0;
+  --accent: #051a31;
+  --accent-hover: #002347;
+  --text-color: #000;
+  --btn-text: #fff;
+}
+
+body.dark {
+  --cell-bg: #333;
+  --cell-border: #aaa;
+  --cell-hover: #555;
+  --accent: #00bfff;
+  --accent-hover: #009acd;
+  --text-color: #fff;
+  --btn-text: #000;
+}

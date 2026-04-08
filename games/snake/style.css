@@ -1,0 +1,38 @@
+
+/* Center the entire game on the page */
+main.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 100px); /* subtracting navbar height */
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Ensure the canvas is not pushed by margin/padding */
+canvas {
+  display: block;
+  margin: 1rem auto;
+  border: 2px solid var(--accent);
+  background-color: black;
+}
+
+canvas {
+  border: 2px solid var(--accent);
+  background-color: black;
+  margin-top: 1rem;
+  max-width: 90vw;
+}
+
+body.light {
+  --cell-bg: #f4f4f4;
+  --accent: #333;
+  --accent-hover: #111;
+}
+
+body.dark {
+  --cell-bg: #222;
+  --accent: #00ffcc;
+  --accent-hover: #00ccaa;
+}

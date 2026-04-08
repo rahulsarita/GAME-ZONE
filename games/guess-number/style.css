@@ -1,0 +1,123 @@
+.game-container {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.game-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Centered Game Box */
+.game-box {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border: 2px solid black;
+  border-radius: 10px;
+  background-color: grey;
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Input Section */
+.input-section,
+.guess-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.input-section label,
+.guess-section p {
+  margin: 0.5rem 0;
+  font-weight: bold;
+}
+
+/* Input Fields */
+input[type="number"] {
+  width: 150px;
+  padding: 6px;
+  margin: 0.3rem 0.5rem;
+  border-radius: 5px;
+  border: 2px solid black;
+  background-color: var(--cell-hover);
+  color: var(--text-color);
+  text-align: center;
+}
+
+/* Buttons */
+button {
+  padding: 8px 16px;
+  margin-top: 1rem;
+  background-color: rgb(54, 252, 255);
+  color: var(--btn-text);
+  border: 2px solid;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: blue;
+}
+
+/* Result Text */
+.result {
+  margin-top: 1rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Game Buttons */
+.game-buttons {
+  margin: 1.5rem 0;
+}
+
+.play-btn {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 1rem;
+  border: 2px solid;
+  border-radius: 6px;
+  background-color: blue;
+  background-color: var(--accent-hover);
+  color: var(--btn-text);
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+}
+
+
+/* How to Play Section */
+.how-to-play {
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+/* Theme Variables */
+body.light {
+  --cell-bg: #ffffff;
+  --cell-border: #00000080;
+  --cell-hover: #f0f0f0;
+  --accent: #051a31;
+  --accent-hover: #002347;
+  --text-color: #000;
+  --btn-text: #fff;
+}
+
+body.dark {
+  --cell-bg: #333;
+  --cell-border: #aaa;
+  --cell-hover: #555;
+  --accent: #00bfff;
+  --accent-hover: #009acd;
+  --text-color: #fff;
+  --btn-text: #000;
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - GameZone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="../../assets/favicon.webp">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #f9f9f9;
+      --text: #222;
+      --card-bg: #fff;
+      --card-shadow: rgba(0, 0, 0, 0.1);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1a1a;
+        --text: #f5f5f5;
+        --card-bg: #2c2c2c;
+        --card-shadow: rgba(255, 255, 255, 0.05);
+      }
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    .about-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: 0 4px 12px var(--card-shadow);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.5rem;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    ul {
+      margin-left: 1rem;
+      line-height: 1.6;
+    }
+
+    li {
+      list-style: '🎮 ';
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 1rem;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+    }
+
+    li{
+      list-style: none;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">🎮 Game Zone</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">🎮Games</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <div class="toggle-container">
+      <label class="switch">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="about-card">
+      <h1>About GameZone</h1>
+      <p>
+        Welcome to <strong>GameZone</strong> – your one-stop destination for fun and addictive browser-based games!
+      </p>
+      <p>
+        Our goal is simple: to bring you a collection of free, fast-loading, and exciting games that you can enjoy anytime, anywhere.
+        Whether you’re into classic arcade games, puzzles, action challenges, or speed tests, we’ve got something for everyone.
+      </p>
+      <p>No downloads. No sign-ups. Just pure gaming fun.</p>
+
+      <h2>Why We Built This</h2>
+      <p>
+        We created this platform to make gaming easily accessible to everyone. Whether you're taking a short break or want to challenge your reflexes, our growing library of games is designed to offer quick, engaging experiences that you can dive right into.
+      </p>
+
+      <h2>What You’ll Find Here</h2>
+      <ul>
+        <li>A variety of mini-games like Snake, Tic Tac Toe, Brick Breaker, Speed Clicker, and more</li>
+        <li>Light/Dark mode for comfortable viewing</li>
+        <li>Mobile and desktop friendly design</li>
+        <li>Regular updates with new games and improvements</li>
+      </ul>
+
+      <p style="margin-top: 2rem;">Thanks for playing – and keep coming back for more! 🚀</p>
+
+      <div class="footer">
+        Made with ❤️ by <strong>TeamX</strong>
+      </div>
+    </div>
+
+  </div>
+  
+  <script src="../../shared/script.js"></script>
+</body>
+</html>

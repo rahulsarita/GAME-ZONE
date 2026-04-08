@@ -1,0 +1,111 @@
+/* Game Layout */
+.game-container {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.game-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Board Layout */
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  gap: 15px;
+  justify-content: center;
+  margin: 1.5rem auto;
+  
+}
+
+/* Cards */
+.card {
+  width: 80px;
+  height: 80px;
+  background-color: var(--card-bg);
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.3s, color 0.3s, transform 0.2s;
+  color: transparent;
+}
+
+.card.flipped,
+.card.matched {
+  color: var(--card-text);
+}
+
+.card.matched {
+  background-color: var(--card-match-bg);
+  border-color: var(--card-match-border);
+  cursor: default;
+}
+
+/* Status Message */
+.status {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+/* Buttons */
+.game-buttons {
+  margin: 1.5rem 0;
+}
+
+.play-btn {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 1rem;
+  border: 2px solid;
+  border-radius: 6px;
+  background-color: #00bfff;
+  color: var(--button-text);
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+}
+
+.play-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+/* How to Play Section */
+.how-to-play {
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: left;
+  font-size: 1rem;
+}
+
+/* Light Theme Variables */
+body.light {
+  --card-bg: #ffffff;
+  --card-border: #333;
+  --card-text: #000;
+  --card-match-bg: #d0ebff;
+  --card-match-border: #339af0;
+
+  --accent: #051a31;
+  --accent-hover: #3c6b94;
+  --button-text: #ffffff;
+}
+
+/* Dark Theme Variables */
+body.dark {
+  --card-bg: #222;
+  --card-border: #ddd;
+  --card-text: #fff;
+  --card-match-bg: #005f73;
+  --card-match-border: #0a9396;
+
+  --accent: #00bfff;
+  --accent-hover: #009acd;
+  --button-text: #ffffff;
+}

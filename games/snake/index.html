@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="../../shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="../../assets/favicon.webp">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🎮Game Zone</div>
+    <ul class="nav-links">
+      <li><a href="../../index.html">🎮Games</a></li>
+      <li><a href="../../shared/about.html">About</a></li>
+    </ul>
+    <div class="toggle-container">
+      <label class="switch">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </nav>
+
+  <!-- Game Section -->
+  <main class="game-container">
+    <h1 class="game-title">Snake Game</h1>
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <p class="status" id="status">Score: <span id="score">0</span></p>
+
+    <div class="game-buttons">
+      <button onclick="location.reload()" class="play-btn">Restart</button>
+      <a href="../../index.html" class="play-btn">Back to Home</a>
+    </div>
+
+    <div class="how-to-play">
+      <h2>How to Play(Use Dark Mode)</h2>
+      <p>Use arrow keys (↑ ↓ ← →) to move the snake. Eat the food to grow. Don’t hit the walls or yourself!</p>
+    </div>
+  </main>
+
+  <script src="../../shared/script.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+

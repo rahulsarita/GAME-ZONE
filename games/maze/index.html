@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maze Game</title>
+  <link rel="stylesheet" href="../../shared/style.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="../../assets/favicon.webp">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🎮 Game Zone</div>
+    <ul class="nav-links">
+      <li><a href="../../index.html">🎮Games</a></li>
+      <li><a href="../../shared/about.html">About</a></li>
+    </ul>
+    <div class="toggle-container">
+      <label class="switch">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </nav>
+
+  <!-- Game -->
+  <main class="game-container">
+    <h1 class="game-title">Maze Game</h1>
+
+    <div class="game-box">
+      <canvas id="mazeCanvas" width="320" height="320"></canvas>
+      <div class="result" id="result"></div>
+    </div>
+
+    <div class="game-buttons">
+      <button onclick="startGame()" class="play-btn">Restart</button>
+      <a href="../../index.html" class="play-btn">Back to Home</a>
+    </div>
+
+    <div class="how-to-play">
+      <h2>How to Play</h2>
+      <p>Use arrow keys to move the blue player through the maze. Reach the green goal!</p>
+    </div>
+  </main>
+
+  <script src="../../shared/script.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

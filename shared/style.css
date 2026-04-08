@@ -1,0 +1,180 @@
+:root {
+  --bg-light: #eaf6ff;
+  --bg-dark: linear-gradient(to right, #0f2027, #203a43, #2c5364); /* Cosmic Blue */
+  --text-light: #000;
+  --text-dark: #fff;
+  --nav-light-bg: #000;
+  --nav-dark-bg: #fff;
+  --nav-light-text: #fff;
+  --nav-dark-text: #000;
+  --primary: #007bff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  transition: background 0.3s, color 0.3s;
+  background: var(--bg-light);
+  color: var(--text-light);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--nav-light-bg);
+  color: var(--nav-light-text);
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar a {
+  color: var(--nav-light-text);
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+body.dark .navbar {
+  background-color: var(--nav-dark-bg);
+  color: var(--nav-dark-text);
+}
+
+body.dark .navbar a {
+  color: var(--nav-dark-text);
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Toggle */
+.toggle-container {
+  display: flex;
+  align-items: center;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.slider {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: #ccc;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+input:checked + .slider {
+  background-color: #2196f3;
+}
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Game grid */
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  padding-inline: 4rem;
+}
+
+.game-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+  overflow: hidden;
+  text-align: center;
+  padding: 1rem;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.game-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+}
+
+.game-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* Play Now Button */
+.play-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.play-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Dark mode */
+body.dark {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+body.dark .game-card {
+  background-color: #222;
+  color: white;
+}
+
+body.dark .play-btn {
+  background-color: #66b0ff;
+}
+body.dark .play-btn:hover {
+  background-color: #3399ff;
+}
+
+li a{
+  font-size: x-large;
+  font-weight: bolder;
+}
+.logo{
+  font-size: x-large;
+  font-weight: bolder;
+}

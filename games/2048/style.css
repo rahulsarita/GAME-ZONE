@@ -1,0 +1,74 @@
+.game-container {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.game-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  gap: 10px;
+  justify-content: center;
+  margin: 1rem auto;
+}
+
+.cell {
+  width: 80px;
+  height: 80px;
+  background-color: var(--cell-bg);
+  border-radius: 6px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff0000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.status {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.game-buttons {
+  margin: 1rem 0;
+}
+
+.play-btn {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 1rem;
+  border: 3px solid black;
+  border-radius: 6px;
+  background-color: var(--accent);
+  background-color: var(--accent-hover);
+  color: #050505;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+}
+
+
+.how-to-play {
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: left;
+}
+
+body.light {
+  --cell-bg: #aaa;
+  --accent: #051a31;
+  --accent-hover: #002347;
+}
+
+body.dark {
+  --cell-bg: #444;
+  --accent: #00bfff;
+  --accent-hover: #009acd;
+}
